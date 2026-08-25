@@ -1,0 +1,21 @@
+Federated learning avec hétérogénéité de données (non-IID)
+·	Type : Federated Learning - FedAvg vs FedProx sur données non-IID
+·	Description : Simuler un entraînement fédéré entre plusieurs clients dont les données sont distribuées de façon non-IID (déséquilibre de classes par client), et comparer l'algorithme FedAvg à FedProx, conçu pour mieux gérer cette hétérogénéité.
+·	Papier(s) de référence :
+o	McMahan et al., 'Communication-Efficient Learning of Deep Networks from Decentralized Data' (FedAvg, 2017) - https://arxiv.org/abs/1602.05629
+o	Li et al., 'Federated Optimization in Heterogeneous Networks' (FedProx, 2020) - https://arxiv.org/abs/1812.06127
+·	Dataset(s) :
+o	CIFAR-10 - https://www.cs.toronto.edu/~kriz/cifar.html
+o	MNIST - https://pytorch.org/vision/stable/generated/torchvision.datasets.MNIST.html
+o	(partitionné en non-IID via partition de Dirichlet par classe)
+·	Technos suggérées : PyTorch, simulation multi-process ou séquentielle (pas d'infra distribuée réelle), Flower (framework de federated learning) ou implémentation maison
+·	Requirements techniques (incluant l'étude d'ablation exigée) :
+·	Partitionner les données en non-IID entre 5-10 clients simulés (partition de Dirichlet, paramètre α contrôlant l'hétérogénéité).
+·	Implémenter FedAvg (agrégation simple des poids) et FedProx (terme de régularisation proximal).
+·	Étude d'ablation : faire varier α (degré d'hétérogénéité) et observer l'écart de performance FedAvg vs FedProx.
+·	Comparer aussi à un entraînement centralisé (borne supérieure théorique) et à un entraînement purement local sans agrégation (borne inférieure).
+·	Mesurer le nombre de rounds de communication nécessaires pour converger.
+·	Application de démonstration attendue : Dashboard de suivi : courbes de convergence par méthode (FedAvg/FedProx/centralisé/local) et par niveau d'hétérogénéité.
+·	Livrables spécifiques attendus :
+·	Tableau croisé algorithme × degré d'hétérogénéité (α) avec accuracy finale et rounds de convergence.
+·	Discussion : à partir de quel niveau d'hétérogénéité FedProx surpasse-t-il significativement FedAvg ?
