@@ -75,6 +75,10 @@ pyyaml
 pytest
 ```
 
+(Versions résolues réellement au Step 9, puis figées : `flwr==1.34.0`, `mlflow==3.15.1`,
+`streamlit==1.62.0`, `matplotlib==3.11.1`, `pandas==2.3.3`, `numpy==2.5.2`,
+`PyYAML==6.0.3`, `pytest==9.1.1`, `torch==2.13.0+cpu`, `torchvision==0.28.0+cpu`.)
+
 - [ ] **Step 2: Écrire le `Dockerfile`**
 
 ```dockerfile
@@ -118,15 +122,30 @@ docs
 
 - [ ] **Step 4: Écrire `docker-compose.yml`**
 
+Créer d'abord `.env` (lu automatiquement par Compose) pour que les conteneurs
+n'écrivent pas en `root` dans les dossiers montés :
+
+```bash
+printf 'HOST_UID=%s\nHOST_GID=%s\n' "$(id -u)" "$(id -g)" > .env
+echo ".env" >> .gitignore
+mkdir -p mlruns/artifacts
+```
+
 ```yaml
 services:
   mlflow:
     build: .
     image: fl-noniid:latest
+    # ":-0" = repli sur root si .env est absent (cas du prof qui clone le depot).
+    user: "${HOST_UID:-0}:${HOST_GID:-0}"
+    environment:
+      HOME: /tmp
+    # MLflow 3.15 refuse le file store ("maintenance mode") : backend SQLite.
+    # Quatre slashes = chemin absolu /mlruns/mlflow.db.
     command: >
       mlflow server --host 0.0.0.0 --port 5000
-      --backend-store-uri file:///mlruns
-      --default-artifact-root file:///mlruns
+      --backend-store-uri sqlite:////mlruns/mlflow.db
+      --default-artifact-root file:///mlruns/artifacts
     ports:
       - "5000:5000"
     volumes:
@@ -135,11 +154,15 @@ services:
   dashboard:
     build: .
     image: fl-noniid:latest
+    user: "${HOST_UID:-0}:${HOST_GID:-0}"
     command: streamlit run dashboard/app.py --server.port 8501 --server.address 0.0.0.0
     ports:
-      - "8501:8501"
+      # 8501 est occupe par un autre projet sur la machine de developpement.
+      - "8502:8501"
     environment:
       MLFLOW_TRACKING_URI: http://mlflow:5000
+      HOME: /tmp
+      MPLCONFIGDIR: /tmp/matplotlib
     depends_on:
       - mlflow
     volumes:
@@ -150,8 +173,11 @@ services:
     build: .
     image: fl-noniid:latest
     profiles: ["train"]
+    user: "${HOST_UID:-0}:${HOST_GID:-0}"
     environment:
       MLFLOW_TRACKING_URI: http://mlflow:5000
+      HOME: /tmp
+      MPLCONFIGDIR: /tmp/matplotlib
     depends_on:
       - mlflow
     volumes:
@@ -233,7 +259,7 @@ si la signature diffère, on l'adapte à partir de cette sortie, jamais de mémo
 
 Run: `docker compose build && docker compose up -d`
 Then: `curl -s -o /dev/null -w "%{http_code}\n" http://localhost:5000`
-Expected: `200`. Ouvrir http://localhost:5000 → UI MLflow vide. Ouvrir http://localhost:8501 → page Streamlit provisoire.
+Expected: `200`. Ouvrir http://localhost:5000 → UI MLflow vide. Ouvrir http://localhost:8502 → page Streamlit provisoire.
 
 - [ ] **Step 12: Commit**
 
@@ -2642,7 +2668,7 @@ with onglets[3]:
 - [ ] **Step 6: Redémarrer le dashboard et le regarder**
 
 Run: `docker compose restart dashboard`
-Then: ouvrir http://localhost:8501
+Then: ouvrir http://localhost:8502
 Expected: les quatre onglets se remplissent. L'onglet « Hétérogénéité » fonctionne même
 sans aucun run terminé.
 
@@ -2761,7 +2787,7 @@ borne inférieure (entraînement purement local).
 docker compose up
 ```
 
-- Dashboard : http://localhost:8501
+- Dashboard : http://localhost:8502
 - Suivi d'expériences MLflow : http://localhost:5000
 
 Les résultats sont **déjà présents** dans `mlruns/` : rien à entraîner pour les consulter.
@@ -2810,7 +2836,7 @@ Run: `grep -n mlruns .gitignore || echo "mlruns n'est pas ignoré : correct"`
 Run: `docker compose --profile train run --rm trainer pytest -v`
 Expected: tous les tests PASS.
 
-Run: `docker compose down && docker compose up -d && sleep 20 && curl -s -o /dev/null -w "mlflow:%{http_code}\n" http://localhost:5000 && curl -s -o /dev/null -w "dashboard:%{http_code}\n" http://localhost:8501`
+Run: `docker compose down && docker compose up -d && sleep 20 && curl -s -o /dev/null -w "mlflow:%{http_code}\n" http://localhost:5000 && curl -s -o /dev/null -w "dashboard:%{http_code}\n" http://localhost:8502`
 Expected: `mlflow:200` et `dashboard:200`.
 
 Ouvrir les deux URL et vérifier que les quatre onglets sont peuplés — c'est exactement

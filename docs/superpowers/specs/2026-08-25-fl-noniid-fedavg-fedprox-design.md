@@ -55,7 +55,7 @@ new-fl-noniid/
 │   ├── run_grid.py            # grille d'ablation complète
 │   └── export_table.py        # MLflow → tableau croisé CSV/Markdown
 ├── dashboard/app.py           # Streamlit
-├── mlruns/                    # file store MLflow, versionné (résultats pré-calculés)
+├── mlruns/                    # mlflow.db (SQLite) + artifacts/, versionnés
 ├── tests/
 └── README.md                  # mode d'emploi pour le prof
 ```
@@ -64,11 +64,11 @@ new-fl-noniid/
 
 | Service | Démarre avec `up` | Rôle | Port |
 |---|---|---|---|
-| `mlflow` | oui | serveur de tracking, file store `/mlruns` | 5000 |
-| `dashboard` | oui | Streamlit, lit MLflow | 8501 |
+| `mlflow` | oui | serveur de tracking, backend SQLite `/mlruns/mlflow.db` | 5000 |
+| `dashboard` | oui | Streamlit, lit MLflow | 8502 |
 | `trainer` | **non** (profil `train`) | lance les expériences à la demande | — |
 
-`docker compose up` → le prof voit en ~30 s l'UI MLflow et le dashboard **déjà peuplés**
+`docker compose up` → le prof voit en ~30 s l'UI MLflow (`:5000`) et le dashboard (`:8502`) **déjà peuplés**
 par les résultats pré-calculés versionnés dans `mlruns/`.
 `docker compose --profile train run --rm trainer python scripts/run_grid.py` → tout rejouer.
 
@@ -79,9 +79,16 @@ Décisions techniques assumées :
 - **PyTorch CPU-only** via `--index-url https://download.pytorch.org/whl/cpu`
   (sinon ~2,5 Go de CUDA inutile).
 - **MNIST téléchargé au build** dans l'image → `up` fonctionne sans réseau.
-- **MLflow en file store** (`mlruns/` = fichiers et dossiers), pas SQLite : versionnable
-  et transportable tel quel. *Piège à gérer* : MLflow écrit des chemins d'artefacts
-  absolus — le chemin doit être identique au build et chez le prof (`/mlruns`).
+- **MLflow en backend SQLite** (`mlruns/mlflow.db`), artefacts dans `mlruns/artifacts/`.
+  Le *file store* était le choix initial, mais MLflow 3.15 le refuse au démarrage
+  (« maintenance mode »). SQLite tient dans un seul fichier : la portabilité visée est
+  préservée. *Piège à gérer* : MLflow écrit des chemins d'artefacts absolus — le chemin
+  doit être identique au build et chez le prof (`/mlruns`).
+- **Conteneurs sous l'UID de l'utilisateur** (`user: "${HOST_UID:-0}:${HOST_GID:-0}"`,
+  alimenté par `.env`) : sans cela, `mlruns/` appartient à `root` sur l'hôte et n'est plus
+  versionnable sans `sudo`. Repli sur `root` si `.env` est absent (cas du prof qui clone).
+- **Dashboard publié sur 8502** (et non 8501) : un autre projet occupe 8501 sur la machine
+  de développement. Le conteneur écoute toujours sur 8501 en interne.
 - **Plafonds Ray** dès le départ (RAM libre faible) : `client_resources` limité,
   `shm_size` fixé dans compose.
 
@@ -217,3 +224,13 @@ Chaque étape : explication → exécution dans le conteneur → sortie visible 
 
 CIFAR-10 sur une grille réduite, si le temps le permet. Le code est paramétré par dataset
 dès le départ ; aucune refonte nécessaire.
+
+## 16. Écarts constatés à l'exécution (journal)
+
+| Date | Constat | Décision |
+|---|---|---|
+| 2026-08-25 | MLflow 3.15.1 refuse le file store (« maintenance mode ») | bascule sur SQLite `mlruns/mlflow.db`, artefacts dans `mlruns/artifacts/` |
+| 2026-08-25 | Port 8501 occupé par un autre projet de la machine | dashboard publié sur 8502 (interne inchangé) |
+| 2026-08-25 | Conteneurs root → `mlruns/` non versionnable sans sudo | `user: "${HOST_UID:-0}:${HOST_GID:-0}"` via `.env` |
+| 2026-08-25 | flwr 1.34.0 : `flwr.client.ClientApp is flwr.clientapp.ClientApp` → True | l'API `server_fn`/`ServerAppComponents` du plan reste valide |
+| 2026-08-25 | `flwr.serverapp.strategy` fournit un `FedProx` natif | non utilisé : le terme proximal doit rester visible dans notre code |

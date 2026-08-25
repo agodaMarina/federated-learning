@@ -1,0 +1,50 @@
+services:
+  mlflow:
+    build: .
+    image: fl-noniid:latest
+    # ":-0" = repli sur root si .env est absent (cas du prof qui clone le depot).
+    user: "${HOST_UID:-0}:${HOST_GID:-0}"
+    environment:
+      HOME: /tmp
+    command: >
+      mlflow server --host 0.0.0.0 --port 5000
+      --backend-store-uri sqlite:////mlruns/mlflow.db
+      --default-artifact-root file:///mlruns/artifacts
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./mlruns:/mlruns
+
+  dashboard:
+    build: .
+    image: fl-noniid:latest
+    user: "${HOST_UID:-0}:${HOST_GID:-0}"
+    command: streamlit run dashboard/app.py --server.port 8501 --server.address 0.0.0.0
+    ports:
+      - "8502:8501"
+    environment:
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      HOME: /tmp
+      MPLCONFIGDIR: /tmp/matplotlib
+    depends_on:
+      - mlflow
+    volumes:
+      - ./:/app
+      - ./mlruns:/mlruns
+
+  trainer:
+    build: .
+    image: fl-noniid:latest
+    profiles: ["train"]
+    user: "${HOST_UID:-0}:${HOST_GID:-0}"
+    environment:
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      HOME: /tmp
+      MPLCONFIGDIR: /tmp/matplotlib
+    depends_on:
+      - mlflow
+    volumes:
+      - ./:/app
+      - ./mlruns:/mlruns
+    shm_size: "2gb"
+    command: python scripts/run_grid.py
