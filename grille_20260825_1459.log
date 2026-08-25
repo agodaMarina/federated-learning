@@ -529,3 +529,1114 @@
 [92mINFO [0m:      
 [92mINFO [0m:      [ROUND 8]
 [92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round   8/30  accuracy=0.9230
+[92mINFO [0m:      fit progress: (8, 0.22895322532653808, {'test_accuracy': 0.923}, 173.92023985600008)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 9]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round   9/30  accuracy=0.9389
+[92mINFO [0m:      fit progress: (9, 0.18325320888757707, {'test_accuracy': 0.9389}, 192.98953387599977)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 10]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  10/30  accuracy=0.9162
+[92mINFO [0m:      fit progress: (10, 0.24756446828842163, {'test_accuracy': 0.9162}, 225.63056977999986)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 11]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  11/30  accuracy=0.9615
+[92mINFO [0m:      fit progress: (11, 0.1208754652582109, {'test_accuracy': 0.9615}, 249.79973055000028)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 12]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (12, 0.14342096572443844, {'test_accuracy': 0.9541}, 269.7118619029998)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[fedprox] round  12/30  accuracy=0.9541
+[92mINFO [0m:      [ROUND 13]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  13/30  accuracy=0.9330
+[92mINFO [0m:      fit progress: (13, 0.21534543968886136, {'test_accuracy': 0.933}, 285.57769430400003)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 14]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (14, 0.11774169458374381, {'test_accuracy': 0.9619}, 306.93198756899983)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 15]
+[fedprox] round  14/30  accuracy=0.9619
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  15/30  accuracy=0.9686
+[92mINFO [0m:      fit progress: (15, 0.09566154165752232, {'test_accuracy': 0.9686}, 324.0680044339997)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 16]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  16/30  accuracy=0.9492
+[92mINFO [0m:      fit progress: (16, 0.1557597043812275, {'test_accuracy': 0.9492}, 352.34446067800036)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 17]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  17/30  accuracy=0.9211
+[92mINFO [0m:      fit progress: (17, 0.25705406291484834, {'test_accuracy': 0.9211}, 370.61434021199966)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 18]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  18/30  accuracy=0.9381
+[92mINFO [0m:      fit progress: (18, 0.19562900992929935, {'test_accuracy': 0.9381}, 390.9699475360003)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 19]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  19/30  accuracy=0.9027
+[92mINFO [0m:      fit progress: (19, 0.34227983736991885, {'test_accuracy': 0.9027}, 408.8844406010003)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 20]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  20/30  accuracy=0.9055
+[92mINFO [0m:      fit progress: (20, 0.33554250349998477, {'test_accuracy': 0.9055}, 427.12420699799986)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 21]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  21/30  accuracy=0.9035
+[92mINFO [0m:      fit progress: (21, 0.47289960594177244, {'test_accuracy': 0.9035}, 437.326074222)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 22]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  22/30  accuracy=0.9723
+[92mINFO [0m:      fit progress: (22, 0.0890087412755005, {'test_accuracy': 0.9723}, 465.2740014560004)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 23]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  23/30  accuracy=0.9759
+[92mINFO [0m:      fit progress: (23, 0.07679716477543115, {'test_accuracy': 0.9759}, 477.3479727390004)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 24]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (24, 0.10978420850392431, {'test_accuracy': 0.9678}, 501.348650422)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[fedprox] round  24/30  accuracy=0.9678
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 25]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  25/30  accuracy=0.9567
+[92mINFO [0m:      fit progress: (25, 0.1353032216310501, {'test_accuracy': 0.9567}, 515.1064911410003)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 26]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  26/30  accuracy=0.9706
+[92mINFO [0m:      fit progress: (26, 0.09302408701716922, {'test_accuracy': 0.9706}, 534.8839632529998)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 27]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  27/30  accuracy=0.9655
+[92mINFO [0m:      fit progress: (27, 0.11693173988163472, {'test_accuracy': 0.9655}, 558.8068401379996)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 28]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  28/30  accuracy=0.9663
+[92mINFO [0m:      fit progress: (28, 0.11228222443461418, {'test_accuracy': 0.9663}, 583.0919652829998)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 29]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  29/30  accuracy=0.9797
+[92mINFO [0m:      fit progress: (29, 0.0670007808122784, {'test_accuracy': 0.9797}, 599.284017248)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 30]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  30/30  accuracy=0.9752
+[92mINFO [0m:      fit progress: (30, 0.08558236642628908, {'test_accuracy': 0.9752}, 623.4969009960005)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [SUMMARY]
+[92mINFO [0m:      Run finished 30 round(s) in 623.50s
+[92mINFO [0m:      	History (loss, centralized):
+[92mINFO [0m:      		round 1: 1.5199250173568726
+[92mINFO [0m:      		round 2: 1.6270386011123656
+[92mINFO [0m:      		round 3: 1.19059933052063
+[92mINFO [0m:      		round 4: 0.9545166357994079
+[92mINFO [0m:      		round 5: 0.9272415030479431
+[92mINFO [0m:      		round 6: 1.0065273725509642
+[92mINFO [0m:      		round 7: 0.40633265423774717
+[92mINFO [0m:      		round 8: 0.22895322532653808
+[92mINFO [0m:      		round 9: 0.18325320888757707
+[92mINFO [0m:      		round 10: 0.24756446828842163
+[92mINFO [0m:      		round 11: 0.1208754652582109
+[92mINFO [0m:      		round 12: 0.14342096572443844
+[92mINFO [0m:      		round 13: 0.21534543968886136
+[92mINFO [0m:      		round 14: 0.11774169458374381
+[92mINFO [0m:      		round 15: 0.09566154165752232
+[92mINFO [0m:      		round 16: 0.1557597043812275
+[92mINFO [0m:      		round 17: 0.25705406291484834
+[92mINFO [0m:      		round 18: 0.19562900992929935
+[92mINFO [0m:      		round 19: 0.34227983736991885
+[92mINFO [0m:      		round 20: 0.33554250349998477
+[92mINFO [0m:      		round 21: 0.47289960594177244
+[92mINFO [0m:      		round 22: 0.0890087412755005
+[92mINFO [0m:      		round 23: 0.07679716477543115
+[92mINFO [0m:      		round 24: 0.10978420850392431
+[92mINFO [0m:      		round 25: 0.1353032216310501
+[92mINFO [0m:      		round 26: 0.09302408701716922
+[92mINFO [0m:      		round 27: 0.11693173988163472
+[92mINFO [0m:      		round 28: 0.11228222443461418
+[92mINFO [0m:      		round 29: 0.0670007808122784
+[92mINFO [0m:      		round 30: 0.08558236642628908
+[92mINFO [0m:      	History (metrics, distributed, fit):
+[92mINFO [0m:      	{'nb_clients_agreges': [(1, 5),
+[92mINFO [0m:      	                        (2, 5),
+[92mINFO [0m:      	                        (3, 5),
+[92mINFO [0m:      	                        (4, 5),
+[92mINFO [0m:      	                        (5, 5),
+[92mINFO [0m:      	                        (6, 5),
+[92mINFO [0m:      	                        (7, 5),
+[92mINFO [0m:      	                        (8, 5),
+[92mINFO [0m:      	                        (9, 5),
+[92mINFO [0m:      	                        (10, 5),
+[92mINFO [0m:      	                        (11, 5),
+[92mINFO [0m:      	                        (12, 5),
+[92mINFO [0m:      	                        (13, 5),
+[92mINFO [0m:      	                        (14, 5),
+[92mINFO [0m:      	                        (15, 5),
+[92mINFO [0m:      	                        (16, 5),
+[92mINFO [0m:      	                        (17, 5),
+[92mINFO [0m:      	                        (18, 5),
+[92mINFO [0m:      	                        (19, 5),
+[92mINFO [0m:      	                        (20, 5),
+[92mINFO [0m:      	                        (21, 5),
+[92mINFO [0m:      	                        (22, 5),
+[92mINFO [0m:      	                        (23, 5),
+[92mINFO [0m:      	                        (24, 5),
+[92mINFO [0m:      	                        (25, 5),
+[92mINFO [0m:      	                        (26, 5),
+[92mINFO [0m:      	                        (27, 5),
+[92mINFO [0m:      	                        (28, 5),
+[92mINFO [0m:      	                        (29, 5),
+[92mINFO [0m:      	                        (30, 5)],
+[92mINFO [0m:      	 'nb_echantillons': [(1, 20875),
+[92mINFO [0m:      	                     (2, 29957),
+[92mINFO [0m:      	                     (3, 25666),
+[92mINFO [0m:      	                     (4, 32312),
+[92mINFO [0m:      	                     (5, 37195),
+[92mINFO [0m:      	                     (6, 27031),
+[92mINFO [0m:      	                     (7, 17538),
+[92mINFO [0m:      	                     (8, 32686),
+[92mINFO [0m:      	                     (9, 24615),
+[92mINFO [0m:      	                     (10, 28855),
+[92mINFO [0m:      	                     (11, 30205),
+[92mINFO [0m:      	                     (12, 27688),
+[92mINFO [0m:      	                     (13, 21596),
+[92mINFO [0m:      	                     (14, 31366),
+[92mINFO [0m:      	                     (15, 25935),
+[92mINFO [0m:      	                     (16, 42255),
+[92mINFO [0m:      	                     (17, 27045),
+[92mINFO [0m:      	                     (18, 27476),
+[92mINFO [0m:      	                     (19, 23532),
+[92mINFO [0m:      	                     (20, 26500),
+[92mINFO [0m:      	                     (21, 14025),
+[92mINFO [0m:      	                     (22, 42255),
+[92mINFO [0m:      	                     (23, 17907),
+[92mINFO [0m:      	                     (24, 35442),
+[92mINFO [0m:      	                     (25, 20663),
+[92mINFO [0m:      	                     (26, 28395),
+[92mINFO [0m:      	                     (27, 35487),
+[92mINFO [0m:      	                     (28, 37195),
+[92mINFO [0m:      	                     (29, 24170),
+[92mINFO [0m:      	                     (30, 36988)],
+[92mINFO [0m:      	 'nb_echecs': [(1, 0),
+[92mINFO [0m:      	               (2, 0),
+[92mINFO [0m:      	               (3, 0),
+[92mINFO [0m:      	               (4, 0),
+[92mINFO [0m:      	               (5, 0),
+[92mINFO [0m:      	               (6, 0),
+[92mINFO [0m:      	               (7, 0),
+[92mINFO [0m:      	               (8, 0),
+[92mINFO [0m:      	               (9, 0),
+[92mINFO [0m:      	               (10, 0),
+[92mINFO [0m:      	               (11, 0),
+[92mINFO [0m:      	               (12, 0),
+[92mINFO [0m:      	               (13, 0),
+[92mINFO [0m:      	               (14, 0),
+[92mINFO [0m:      	               (15, 0),
+[92mINFO [0m:      	               (16, 0),
+[92mINFO [0m:      	               (17, 0),
+[92mINFO [0m:      	               (18, 0),
+[92mINFO [0m:      	               (19, 0),
+[92mINFO [0m:      	               (20, 0),
+[92mINFO [0m:      	               (21, 0),
+[92mINFO [0m:      	               (22, 0),
+[92mINFO [0m:      	               (23, 0),
+[92mINFO [0m:      	               (24, 0),
+[92mINFO [0m:      	               (25, 0),
+[92mINFO [0m:      	               (26, 0),
+[92mINFO [0m:      	               (27, 0),
+[92mINFO [0m:      	               (28, 0),
+[92mINFO [0m:      	               (29, 0),
+[92mINFO [0m:      	               (30, 0)]}
+[92mINFO [0m:      	History (metrics, centralized):
+[92mINFO [0m:      	{'test_accuracy': [(1, 0.4801),
+[92mINFO [0m:      	                   (2, 0.5965),
+[92mINFO [0m:      	                   (3, 0.6881),
+[92mINFO [0m:      	                   (4, 0.83),
+[92mINFO [0m:      	                   (5, 0.8234),
+[92mINFO [0m:      	                   (6, 0.8235),
+[92mINFO [0m:      	                   (7, 0.8563),
+[92mINFO [0m:      	                   (8, 0.923),
+[92mINFO [0m:      	                   (9, 0.9389),
+[92mINFO [0m:      	                   (10, 0.9162),
+[92mINFO [0m:      	                   (11, 0.9615),
+[92mINFO [0m:      	                   (12, 0.9541),
+[92mINFO [0m:      	                   (13, 0.933),
+[92mINFO [0m:      	                   (14, 0.9619),
+[92mINFO [0m:      	                   (15, 0.9686),
+[92mINFO [0m:      	                   (16, 0.9492),
+[92mINFO [0m:      	                   (17, 0.9211),
+[92mINFO [0m:      	                   (18, 0.9381),
+[92mINFO [0m:      	                   (19, 0.9027),
+[92mINFO [0m:      	                   (20, 0.9055),
+[92mINFO [0m:      	                   (21, 0.9035),
+[92mINFO [0m:      	                   (22, 0.9723),
+[92mINFO [0m:      	                   (23, 0.9759),
+[92mINFO [0m:      	                   (24, 0.9678),
+[92mINFO [0m:      	                   (25, 0.9567),
+[92mINFO [0m:      	                   (26, 0.9706),
+[92mINFO [0m:      	                   (27, 0.9655),
+[92mINFO [0m:      	                   (28, 0.9663),
+[92mINFO [0m:      	                   (29, 0.9797),
+[92mINFO [0m:      	                   (30, 0.9752)]}
+[92mINFO [0m:      
+[36m(ClientAppActor pid=2402)[0m [93mWARNING [0m:   Manually terminating ClientAppActor
+[36m(ClientAppActor pid=2403)[0m [93mWARNING [0m:   Manually terminating ClientAppActor[32m [repeated 2x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+🏃 View run fedprox_alpha0.05_mu0.01_seed0 at: http://mlflow:5000/#/experiments/1/runs/00f8c9e580194b64bcf667028b32bc5a
+🧪 View experiment at: http://mlflow:5000/#/experiments/1
+--- fedprox_alpha0.05_mu0.01_seed0 termine en 634s
+>>> mu=0.01     accuracy finale = 0.9715
+
+=== fedprox_alpha0.05_mu0.1_seed0 ===
+[93mWARNING [0m:   DEPRECATED FEATURE: The `run_simulation` function is deprecated and will be removed in a future version of Flower. Please use `flwr run` in the CLI instead to run your simulation. Refer to the Flower Tutorials for more details: https://flower.ai/docs/framework/tutorial-quickstart-pytorch.html
+
+            This is a deprecated feature. It will be removed
+            entirely in future versions of Flower.
+        
+[92mINFO [0m:      Starting Flower ServerApp, config: num_rounds=30, no round_timeout
+[92mINFO [0m:      
+[92mINFO [0m:      [INIT]
+[92mINFO [0m:      Using initial global parameters provided by strategy
+[92mINFO [0m:      Starting evaluation of initial global parameters
+[92mINFO [0m:      Evaluation returned no results (`None`)
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 1]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+/usr/local/lib/python3.12/site-packages/ray/_private/worker.py:2051: FutureWarning: Tip: In future versions of Ray, Ray will no longer override accelerator visible devices env var if num_gpus=0 or num_gpus=None (default). To enable this behavior and turn off this error message, set RAY_ACCEL_ENV_VAR_OVERRIDE_ON_ZERO=0
+  warnings.warn(
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round   1/30  accuracy=0.3700
+[92mINFO [0m:      fit progress: (1, 2.69305131111145, {'test_accuracy': 0.37}, 26.987953336999453)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 2]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round   2/30  accuracy=0.6277
+[92mINFO [0m:      fit progress: (2, 1.0770879247665406, {'test_accuracy': 0.6277}, 43.64332438499969)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 3]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round   3/30  accuracy=0.6409
+[92mINFO [0m:      fit progress: (3, 1.0330342884063721, {'test_accuracy': 0.6409}, 65.86459173499952)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 4]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round   4/30  accuracy=0.7657
+[92mINFO [0m:      fit progress: (4, 0.5750526688575744, {'test_accuracy': 0.7657}, 89.82255773799989)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 5]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (5, 0.7356903809547425, {'test_accuracy': 0.7676}, 106.63481987900013)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 6]
+[fedprox] round   5/30  accuracy=0.7676
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round   6/30  accuracy=0.7596
+[92mINFO [0m:      fit progress: (6, 0.6724275519371032, {'test_accuracy': 0.7596}, 130.20815546999984)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 7]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round   7/30  accuracy=0.8501
+[92mINFO [0m:      fit progress: (7, 0.544316954088211, {'test_accuracy': 0.8501}, 152.8436533490003)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 8]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round   8/30  accuracy=0.8332
+[92mINFO [0m:      fit progress: (8, 0.7669413865089416, {'test_accuracy': 0.8332}, 174.63754360300027)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 9]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (9, 0.5672882382392883, {'test_accuracy': 0.8006}, 195.09860497499994)
+[fedprox] round   9/30  accuracy=0.8006
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 10]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (10, 0.9092615003585816, {'test_accuracy': 0.7686}, 214.071413011)
+[fedprox] round  10/30  accuracy=0.7686
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 11]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (11, 0.6910936324119568, {'test_accuracy': 0.8196}, 236.46888118599963)
+[fedprox] round  11/30  accuracy=0.8196
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 12]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  12/30  accuracy=0.8472
+[92mINFO [0m:      fit progress: (12, 0.5607149542331695, {'test_accuracy': 0.8472}, 253.56439317399963)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 13]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  13/30  accuracy=0.8515
+[92mINFO [0m:      fit progress: (13, 0.5801066886901856, {'test_accuracy': 0.8515}, 279.98506474199985)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 14]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  14/30  accuracy=0.8361
+[92mINFO [0m:      fit progress: (14, 0.7640586000442505, {'test_accuracy': 0.8361}, 300.96206699899994)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 15]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  15/30  accuracy=0.8285
+[92mINFO [0m:      fit progress: (15, 0.48492258586883547, {'test_accuracy': 0.8285}, 321.2985632310001)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 16]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  16/30  accuracy=0.8993
+[92mINFO [0m:      fit progress: (16, 0.30090565831661226, {'test_accuracy': 0.8993}, 339.53558827100005)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 17]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  17/30  accuracy=0.8896
+[92mINFO [0m:      fit progress: (17, 0.31778569824695585, {'test_accuracy': 0.8896}, 362.84240582799976)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 18]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  18/30  accuracy=0.9051
+[92mINFO [0m:      fit progress: (18, 0.2914571645140648, {'test_accuracy': 0.9051}, 379.22626237999975)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 19]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  19/30  accuracy=0.8864
+[92mINFO [0m:      fit progress: (19, 0.31637229495048524, {'test_accuracy': 0.8864}, 389.5703526319994)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 20]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (20, 0.3228776965379715, {'test_accuracy': 0.8866}, 398.99978668099993)
+[fedprox] round  20/30  accuracy=0.8866
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 21]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (21, 0.41663879392147063, {'test_accuracy': 0.8658}, 410.520473478)
+[fedprox] round  21/30  accuracy=0.8658
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 22]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  22/30  accuracy=0.8960
+[92mINFO [0m:      fit progress: (22, 0.31715801997184756, {'test_accuracy': 0.896}, 430.0630451289999)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 23]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  23/30  accuracy=0.8982
+[92mINFO [0m:      fit progress: (23, 0.31917273228168486, {'test_accuracy': 0.8982}, 450.5917044079997)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 24]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (24, 0.28628446532487867, {'test_accuracy': 0.8922}, 470.23293262599964)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 25]
+[fedprox] round  24/30  accuracy=0.8922
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  25/30  accuracy=0.8918
+[92mINFO [0m:      fit progress: (25, 0.29671670367717745, {'test_accuracy': 0.8918}, 488.89778396600013)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 26]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  26/30  accuracy=0.9301
+[92mINFO [0m:      fit progress: (26, 0.20401661999821663, {'test_accuracy': 0.9301}, 517.1728727029995)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 27]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  27/30  accuracy=0.9376
+[92mINFO [0m:      fit progress: (27, 0.1803276697397232, {'test_accuracy': 0.9376}, 539.1572907999998)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 28]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  28/30  accuracy=0.9416
+[92mINFO [0m:      fit progress: (28, 0.1790961589664221, {'test_accuracy': 0.9416}, 555.669773177)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 29]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  29/30  accuracy=0.9650
+[92mINFO [0m:      fit progress: (29, 0.10894893451631069, {'test_accuracy': 0.965}, 581.6507218449997)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 30]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  30/30  accuracy=0.9408
+[92mINFO [0m:      fit progress: (30, 0.18023542229235173, {'test_accuracy': 0.9408}, 599.0989930079995)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [SUMMARY]
+[92mINFO [0m:      Run finished 30 round(s) in 599.10s
+[92mINFO [0m:      	History (loss, centralized):
+[92mINFO [0m:      		round 1: 2.69305131111145
+[92mINFO [0m:      		round 2: 1.0770879247665406
+[92mINFO [0m:      		round 3: 1.0330342884063721
+[92mINFO [0m:      		round 4: 0.5750526688575744
+[92mINFO [0m:      		round 5: 0.7356903809547425
+[92mINFO [0m:      		round 6: 0.6724275519371032
+[92mINFO [0m:      		round 7: 0.544316954088211
+[92mINFO [0m:      		round 8: 0.7669413865089416
+[92mINFO [0m:      		round 9: 0.5672882382392883
+[92mINFO [0m:      		round 10: 0.9092615003585816
+[92mINFO [0m:      		round 11: 0.6910936324119568
+[92mINFO [0m:      		round 12: 0.5607149542331695
+[92mINFO [0m:      		round 13: 0.5801066886901856
+[92mINFO [0m:      		round 14: 0.7640586000442505
+[92mINFO [0m:      		round 15: 0.48492258586883547
+[92mINFO [0m:      		round 16: 0.30090565831661226
+[92mINFO [0m:      		round 17: 0.31778569824695585
+[92mINFO [0m:      		round 18: 0.2914571645140648
+[92mINFO [0m:      		round 19: 0.31637229495048524
+[92mINFO [0m:      		round 20: 0.3228776965379715
+[92mINFO [0m:      		round 21: 0.41663879392147063
+[92mINFO [0m:      		round 22: 0.31715801997184756
+[92mINFO [0m:      		round 23: 0.31917273228168486
+[92mINFO [0m:      		round 24: 0.28628446532487867
+[92mINFO [0m:      		round 25: 0.29671670367717745
+[92mINFO [0m:      		round 26: 0.20401661999821663
+[92mINFO [0m:      		round 27: 0.1803276697397232
+[92mINFO [0m:      		round 28: 0.1790961589664221
+[92mINFO [0m:      		round 29: 0.10894893451631069
+[92mINFO [0m:      		round 30: 0.18023542229235173
+[92mINFO [0m:      	History (metrics, distributed, fit):
+[92mINFO [0m:      	{'nb_clients_agreges': [(1, 5),
+[92mINFO [0m:      	                        (2, 5),
+[92mINFO [0m:      	                        (3, 5),
+[92mINFO [0m:      	                        (4, 5),
+[92mINFO [0m:      	                        (5, 5),
+[92mINFO [0m:      	                        (6, 5),
+[92mINFO [0m:      	                        (7, 5),
+[92mINFO [0m:      	                        (8, 5),
+[92mINFO [0m:      	                        (9, 5),
+[92mINFO [0m:      	                        (10, 5),
+[92mINFO [0m:      	                        (11, 5),
+[92mINFO [0m:      	                        (12, 5),
+[92mINFO [0m:      	                        (13, 5),
+[92mINFO [0m:      	                        (14, 5),
+[92mINFO [0m:      	                        (15, 5),
+[92mINFO [0m:      	                        (16, 5),
+[92mINFO [0m:      	                        (17, 5),
+[92mINFO [0m:      	                        (18, 5),
+[92mINFO [0m:      	                        (19, 5),
+[92mINFO [0m:      	                        (20, 5),
+[92mINFO [0m:      	                        (21, 5),
+[92mINFO [0m:      	                        (22, 5),
+[92mINFO [0m:      	                        (23, 5),
+[92mINFO [0m:      	                        (24, 5),
+[92mINFO [0m:      	                        (25, 5),
+[92mINFO [0m:      	                        (26, 5),
+[92mINFO [0m:      	                        (27, 5),
+[92mINFO [0m:      	                        (28, 5),
+[92mINFO [0m:      	                        (29, 5),
+[92mINFO [0m:      	                        (30, 5)],
+[92mINFO [0m:      	 'nb_echantillons': [(1, 27414),
+[92mINFO [0m:      	                     (2, 22098),
+[92mINFO [0m:      	                     (3, 31428),
+[92mINFO [0m:      	                     (4, 36877),
+[92mINFO [0m:      	                     (5, 22961),
+[92mINFO [0m:      	                     (6, 35310),
+[92mINFO [0m:      	                     (7, 35442),
+[92mINFO [0m:      	                     (8, 33132),
+[92mINFO [0m:      	                     (9, 28804),
+[92mINFO [0m:      	                     (10, 27045),
+[92mINFO [0m:      	                     (11, 34227),
+[92mINFO [0m:      	                     (12, 23123),
+[92mINFO [0m:      	                     (13, 39125),
+[92mINFO [0m:      	                     (14, 31322),
+[92mINFO [0m:      	                     (15, 30614),
+[92mINFO [0m:      	                     (16, 26161),
+[92mINFO [0m:      	                     (17, 35280),
+[92mINFO [0m:      	                     (18, 23193),
+[92mINFO [0m:      	                     (19, 15016),
+[92mINFO [0m:      	                     (20, 12266),
+[92mINFO [0m:      	                     (21, 15178),
+[92mINFO [0m:      	                     (22, 26161),
+[92mINFO [0m:      	                     (23, 30164),
+[92mINFO [0m:      	                     (24, 30452),
+[92mINFO [0m:      	                     (25, 27484),
+[92mINFO [0m:      	                     (26, 42462),
+[92mINFO [0m:      	                     (27, 32524),
+[92mINFO [0m:      	                     (28, 22961),
+[92mINFO [0m:      	                     (29, 40921),
+[92mINFO [0m:      	                     (30, 24564)],
+[92mINFO [0m:      	 'nb_echecs': [(1, 0),
+[92mINFO [0m:      	               (2, 0),
+[92mINFO [0m:      	               (3, 0),
+[92mINFO [0m:      	               (4, 0),
+[92mINFO [0m:      	               (5, 0),
+[92mINFO [0m:      	               (6, 0),
+[92mINFO [0m:      	               (7, 0),
+[92mINFO [0m:      	               (8, 0),
+[92mINFO [0m:      	               (9, 0),
+[92mINFO [0m:      	               (10, 0),
+[92mINFO [0m:      	               (11, 0),
+[92mINFO [0m:      	               (12, 0),
+[92mINFO [0m:      	               (13, 0),
+[92mINFO [0m:      	               (14, 0),
+[92mINFO [0m:      	               (15, 0),
+[92mINFO [0m:      	               (16, 0),
+[92mINFO [0m:      	               (17, 0),
+[92mINFO [0m:      	               (18, 0),
+[92mINFO [0m:      	               (19, 0),
+[92mINFO [0m:      	               (20, 0),
+[92mINFO [0m:      	               (21, 0),
+[92mINFO [0m:      	               (22, 0),
+[92mINFO [0m:      	               (23, 0),
+[92mINFO [0m:      	               (24, 0),
+[92mINFO [0m:      	               (25, 0),
+[92mINFO [0m:      	               (26, 0),
+[92mINFO [0m:      	               (27, 0),
+[92mINFO [0m:      	               (28, 0),
+[92mINFO [0m:      	               (29, 0),
+[92mINFO [0m:      	               (30, 0)]}
+[92mINFO [0m:      	History (metrics, centralized):
+[92mINFO [0m:      	{'test_accuracy': [(1, 0.37),
+[92mINFO [0m:      	                   (2, 0.6277),
+[92mINFO [0m:      	                   (3, 0.6409),
+[92mINFO [0m:      	                   (4, 0.7657),
+[92mINFO [0m:      	                   (5, 0.7676),
+[92mINFO [0m:      	                   (6, 0.7596),
+[92mINFO [0m:      	                   (7, 0.8501),
+[92mINFO [0m:      	                   (8, 0.8332),
+[92mINFO [0m:      	                   (9, 0.8006),
+[92mINFO [0m:      	                   (10, 0.7686),
+[92mINFO [0m:      	                   (11, 0.8196),
+[92mINFO [0m:      	                   (12, 0.8472),
+[92mINFO [0m:      	                   (13, 0.8515),
+[92mINFO [0m:      	                   (14, 0.8361),
+[92mINFO [0m:      	                   (15, 0.8285),
+[92mINFO [0m:      	                   (16, 0.8993),
+[92mINFO [0m:      	                   (17, 0.8896),
+[92mINFO [0m:      	                   (18, 0.9051),
+[92mINFO [0m:      	                   (19, 0.8864),
+[92mINFO [0m:      	                   (20, 0.8866),
+[92mINFO [0m:      	                   (21, 0.8658),
+[92mINFO [0m:      	                   (22, 0.896),
+[92mINFO [0m:      	                   (23, 0.8982),
+[92mINFO [0m:      	                   (24, 0.8922),
+[92mINFO [0m:      	                   (25, 0.8918),
+[92mINFO [0m:      	                   (26, 0.9301),
+[92mINFO [0m:      	                   (27, 0.9376),
+[92mINFO [0m:      	                   (28, 0.9416),
+[92mINFO [0m:      	                   (29, 0.965),
+[92mINFO [0m:      	                   (30, 0.9408)]}
+[92mINFO [0m:      
+[36m(ClientAppActor pid=3776)[0m [93mWARNING [0m:   Manually terminating ClientAppActor
+[36m(ClientAppActor pid=3773)[0m [93mWARNING [0m:   Manually terminating ClientAppActor[32m [repeated 2x across cluster] (Ray deduplicates logs by default. Set RAY_DEDUP_LOGS=0 to disable log deduplication, or see https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#log-deduplication for more options.)[0m
+🏃 View run fedprox_alpha0.05_mu0.1_seed0 at: http://mlflow:5000/#/experiments/1/runs/1ac78c238c8d46c6ba529c6ca4880906
+🧪 View experiment at: http://mlflow:5000/#/experiments/1
+--- fedprox_alpha0.05_mu0.1_seed0 termine en 610s
+>>> mu=0.1      accuracy finale = 0.9430
+
+=== fedprox_alpha0.05_mu1.0_seed0 ===
+[93mWARNING [0m:   DEPRECATED FEATURE: The `run_simulation` function is deprecated and will be removed in a future version of Flower. Please use `flwr run` in the CLI instead to run your simulation. Refer to the Flower Tutorials for more details: https://flower.ai/docs/framework/tutorial-quickstart-pytorch.html
+
+            This is a deprecated feature. It will be removed
+            entirely in future versions of Flower.
+        
+[92mINFO [0m:      Starting Flower ServerApp, config: num_rounds=30, no round_timeout
+[92mINFO [0m:      
+[92mINFO [0m:      [INIT]
+[92mINFO [0m:      Using initial global parameters provided by strategy
+[92mINFO [0m:      Starting evaluation of initial global parameters
+[92mINFO [0m:      Evaluation returned no results (`None`)
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 1]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+/usr/local/lib/python3.12/site-packages/ray/_private/worker.py:2051: FutureWarning: Tip: In future versions of Ray, Ray will no longer override accelerator visible devices env var if num_gpus=0 or num_gpus=None (default). To enable this behavior and turn off this error message, set RAY_ACCEL_ENV_VAR_OVERRIDE_ON_ZERO=0
+  warnings.warn(
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round   1/30  accuracy=0.2804
+[92mINFO [0m:      fit progress: (1, 2.2256287948608398, {'test_accuracy': 0.2804}, 26.649544965000132)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 2]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round   2/30  accuracy=0.4720
+[92mINFO [0m:      fit progress: (2, 1.6513279388427735, {'test_accuracy': 0.472}, 41.762603776000105)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 3]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round   3/30  accuracy=0.5146
+[92mINFO [0m:      fit progress: (3, 1.3811878730773925, {'test_accuracy': 0.5146}, 65.61513349600045)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 4]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round   4/30  accuracy=0.4827
+[92mINFO [0m:      fit progress: (4, 1.486627679824829, {'test_accuracy': 0.4827}, 78.26217317300052)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 5]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (5, 1.3066044376373291, {'test_accuracy': 0.5644}, 108.09342722800011)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 6]
+[fedprox] round   5/30  accuracy=0.5644
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (6, 1.0045027530670165, {'test_accuracy': 0.6626}, 134.91064184100014)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 7]
+[fedprox] round   6/30  accuracy=0.6626
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (7, 1.5136422643661498, {'test_accuracy': 0.5509}, 146.42365115400025)
+[fedprox] round   7/30  accuracy=0.5509
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 8]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round   8/30  accuracy=0.6370
+[92mINFO [0m:      fit progress: (8, 1.1752669223785401, {'test_accuracy': 0.637}, 157.26977379900018)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 9]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round   9/30  accuracy=0.6312
+[92mINFO [0m:      fit progress: (9, 1.118819049835205, {'test_accuracy': 0.6312}, 174.34723511999982)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 10]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  10/30  accuracy=0.6242
+[92mINFO [0m:      fit progress: (10, 1.047912494468689, {'test_accuracy': 0.6242}, 192.4131902529998)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 11]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  11/30  accuracy=0.7009
+[92mINFO [0m:      fit progress: (11, 0.997956143951416, {'test_accuracy': 0.7009}, 215.05222087499988)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 12]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  12/30  accuracy=0.6903
+[92mINFO [0m:      fit progress: (12, 1.0104075974464417, {'test_accuracy': 0.6903}, 233.296034383)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 13]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  13/30  accuracy=0.7601
+[92mINFO [0m:      fit progress: (13, 0.9632421845436097, {'test_accuracy': 0.7601}, 245.577735373)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 14]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  14/30  accuracy=0.7270
+[92mINFO [0m:      fit progress: (14, 0.9952101812362671, {'test_accuracy': 0.727}, 254.73752402799983)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 15]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  15/30  accuracy=0.8162
+[92mINFO [0m:      fit progress: (15, 0.556535710811615, {'test_accuracy': 0.8162}, 260.9358454129997)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 16]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  16/30  accuracy=0.7716
+[92mINFO [0m:      fit progress: (16, 0.7022064169883728, {'test_accuracy': 0.7716}, 272.06208366900046)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 17]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  17/30  accuracy=0.7985
+[92mINFO [0m:      fit progress: (17, 0.5765386717319488, {'test_accuracy': 0.7985}, 278.93653335399995)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 18]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  18/30  accuracy=0.8682
+[92mINFO [0m:      fit progress: (18, 0.4109587092161179, {'test_accuracy': 0.8682}, 292.97321119200024)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 19]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  19/30  accuracy=0.8276
+[92mINFO [0m:      fit progress: (19, 0.5450675153255463, {'test_accuracy': 0.8276}, 302.8811782109997)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 20]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  20/30  accuracy=0.7784
+[92mINFO [0m:      fit progress: (20, 0.6938327030181884, {'test_accuracy': 0.7784}, 314.31235920200015)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 21]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[92mINFO [0m:      fit progress: (21, 0.8251537755012512, {'test_accuracy': 0.7186}, 324.307928575)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[fedprox] round  21/30  accuracy=0.7186
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 22]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  22/30  accuracy=0.7133
+[92mINFO [0m:      fit progress: (22, 0.8178782755851746, {'test_accuracy': 0.7133}, 336.1238651350004)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 23]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  23/30  accuracy=0.8145
+[92mINFO [0m:      fit progress: (23, 0.5783931519508362, {'test_accuracy': 0.8145}, 345.75726301899977)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 24]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  24/30  accuracy=0.8615
+[92mINFO [0m:      fit progress: (24, 0.41393982067108154, {'test_accuracy': 0.8615}, 352.34264997300033)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 25]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  25/30  accuracy=0.8104
+[92mINFO [0m:      fit progress: (25, 0.5577851383686065, {'test_accuracy': 0.8104}, 362.1691232100002)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 26]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  26/30  accuracy=0.8107
+[92mINFO [0m:      fit progress: (26, 0.5230428184032441, {'test_accuracy': 0.8107}, 372.34555040299983)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 27]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  27/30  accuracy=0.8776
+[92mINFO [0m:      fit progress: (27, 0.39544497239589693, {'test_accuracy': 0.8776}, 384.58241332499983)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 28]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  28/30  accuracy=0.8556
+[92mINFO [0m:      fit progress: (28, 0.45355635697841645, {'test_accuracy': 0.8556}, 399.4265567450002)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 29]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  29/30  accuracy=0.8794
+[92mINFO [0m:      fit progress: (29, 0.37932148119211195, {'test_accuracy': 0.8794}, 408.1945721259999)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 30]
+[92mINFO [0m:      configure_fit: strategy sampled 5 clients (out of 10)
+[92mINFO [0m:      aggregate_fit: received 5 results and 0 failures
+[fedprox] round  30/30  accuracy=0.8457
+[92mINFO [0m:      fit progress: (30, 0.43524384002685546, {'test_accuracy': 0.8457}, 420.42843963500036)
+[92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+[92mINFO [0m:      
+[92mINFO [0m:      [SUMMARY]
+[92mINFO [0m:      Run finished 30 round(s) in 420.43s
+[92mINFO [0m:      	History (loss, centralized):
+[92mINFO [0m:      		round 1: 2.2256287948608398
+[92mINFO [0m:      		round 2: 1.6513279388427735
+[92mINFO [0m:      		round 3: 1.3811878730773925
+[92mINFO [0m:      		round 4: 1.486627679824829
+[92mINFO [0m:      		round 5: 1.3066044376373291
+[92mINFO [0m:      		round 6: 1.0045027530670165
+[92mINFO [0m:      		round 7: 1.5136422643661498
+[92mINFO [0m:      		round 8: 1.1752669223785401
+[92mINFO [0m:      		round 9: 1.118819049835205
+[92mINFO [0m:      		round 10: 1.047912494468689
+[92mINFO [0m:      		round 11: 0.997956143951416
+[92mINFO [0m:      		round 12: 1.0104075974464417
+[92mINFO [0m:      		round 13: 0.9632421845436097
+[92mINFO [0m:      		round 14: 0.9952101812362671
+[92mINFO [0m:      		round 15: 0.556535710811615
+[92mINFO [0m:      		round 16: 0.7022064169883728
+[92mINFO [0m:      		round 17: 0.5765386717319488
+[92mINFO [0m:      		round 18: 0.4109587092161179
+[92mINFO [0m:      		round 19: 0.5450675153255463
+[92mINFO [0m:      		round 20: 0.6938327030181884
+[92mINFO [0m:      		round 21: 0.8251537755012512
+[92mINFO [0m:      		round 22: 0.8178782755851746
+[92mINFO [0m:      		round 23: 0.5783931519508362
+[92mINFO [0m:      		round 24: 0.41393982067108154
+[92mINFO [0m:      		round 25: 0.5577851383686065
+[92mINFO [0m:      		round 26: 0.5230428184032441
+[92mINFO [0m:      		round 27: 0.39544497239589693
+[92mINFO [0m:      		round 28: 0.45355635697841645
+[92mINFO [0m:      		round 29: 0.37932148119211195
+[92mINFO [0m:      		round 30: 0.43524384002685546
+[92mINFO [0m:      	History (metrics, distributed, fit):
+[92mINFO [0m:      	{'nb_clients_agreges': [(1, 5),
+[92mINFO [0m:      	                        (2, 5),
+[92mINFO [0m:      	                        (3, 5),
+[92mINFO [0m:      	                        (4, 5),
+[92mINFO [0m:      	                        (5, 5),
+[92mINFO [0m:      	                        (6, 5),
+[92mINFO [0m:      	                        (7, 5),
+[92mINFO [0m:      	                        (8, 5),
+[92mINFO [0m:      	                        (9, 5),
+[92mINFO [0m:      	                        (10, 5),
+[92mINFO [0m:      	                        (11, 5),
+[92mINFO [0m:      	                        (12, 5),
+[92mINFO [0m:      	                        (13, 5),
+[92mINFO [0m:      	                        (14, 5),
+[92mINFO [0m:      	                        (15, 5),
+[92mINFO [0m:      	                        (16, 5),
+[92mINFO [0m:      	                        (17, 5),
+[92mINFO [0m:      	                        (18, 5),
+[92mINFO [0m:      	                        (19, 5),
+[92mINFO [0m:      	                        (20, 5),
+[92mINFO [0m:      	                        (21, 5),
+[92mINFO [0m:      	                        (22, 5),
+[92mINFO [0m:      	                        (23, 5),
+[92mINFO [0m:      	                        (24, 5),
+[92mINFO [0m:      	                        (25, 5),
+[92mINFO [0m:      	                        (26, 5),
+[92mINFO [0m:      	                        (27, 5),
+[92mINFO [0m:      	                        (28, 5),
+[92mINFO [0m:      	                        (29, 5),
+[92mINFO [0m:      	                        (30, 5)],
+[92mINFO [0m:      	 'nb_echantillons': [(1, 25711),
+[92mINFO [0m:      	                     (2, 20668),
+[92mINFO [0m:      	                     (3, 34127),
+[92mINFO [0m:      	                     (4, 17700),
+[92mINFO [0m:      	                     (5, 43620),
+[92mINFO [0m:      	                     (6, 40759),
+[92mINFO [0m:      	                     (7, 17533),
+[92mINFO [0m:      	                     (8, 13793),
+[92mINFO [0m:      	                     (9, 23193),
+[92mINFO [0m:      	                     (10, 25666),
+[92mINFO [0m:      	                     (11, 34065),
+[92mINFO [0m:      	                     (12, 42300),
+[92mINFO [0m:      	                     (13, 36375),
+[92mINFO [0m:      	                     (14, 23123),
+[92mINFO [0m:      	                     (15, 13863),
+[92mINFO [0m:      	                     (16, 31772),
+[92mINFO [0m:      	                     (17, 18853),
+[92mINFO [0m:      	                     (18, 40940),
+[92mINFO [0m:      	                     (19, 25884),
+[92mINFO [0m:      	                     (20, 28634),
+[92mINFO [0m:      	                     (21, 24564),
+[92mINFO [0m:      	                     (22, 31772),
+[92mINFO [0m:      	                     (23, 22961),
+[92mINFO [0m:      	                     (24, 15183),
+[92mINFO [0m:      	                     (25, 24351),
+[92mINFO [0m:      	                     (26, 27252),
+[92mINFO [0m:      	                     (27, 31145),
+[92mINFO [0m:      	                     (28, 43620),
+[92mINFO [0m:      	                     (29, 23012),
+[92mINFO [0m:      	                     (30, 32925)],
+[92mINFO [0m:      	 'nb_echecs': [(1, 0),
+[92mINFO [0m:      	               (2, 0),
+[92mINFO [0m:      	               (3, 0),
+[92mINFO [0m:      	               (4, 0),
+[92mINFO [0m:      	               (5, 0),
+[92mINFO [0m:      	               (6, 0),
+[92mINFO [0m:      	               (7, 0),
+[92mINFO [0m:      	               (8, 0),
+[92mINFO [0m:      	               (9, 0),
+[92mINFO [0m:      	               (10, 0),
+[92mINFO [0m:      	               (11, 0),
+[92mINFO [0m:      	               (12, 0),
+[92mINFO [0m:      	               (13, 0),
+[92mINFO [0m:      	               (14, 0),
+[92mINFO [0m:      	               (15, 0),
+[92mINFO [0m:      	               (16, 0),
+[92mINFO [0m:      	               (17, 0),
+[92mINFO [0m:      	               (18, 0),
+[92mINFO [0m:      	               (19, 0),
+[92mINFO [0m:      	               (20, 0),
+[92mINFO [0m:      	               (21, 0),
+[92mINFO [0m:      	               (22, 0),
+[92mINFO [0m:      	               (23, 0),
+[92mINFO [0m:      	               (24, 0),
+[92mINFO [0m:      	               (25, 0),
+[92mINFO [0m:      	               (26, 0),
+[92mINFO [0m:      	               (27, 0),
+[92mINFO [0m:      	               (28, 0),
+[92mINFO [0m:      	               (29, 0),
+[92mINFO [0m:      	               (30, 0)]}
+[92mINFO [0m:      	History (metrics, centralized):
+[92mINFO [0m:      	{'test_accuracy': [(1, 0.2804),
+[92mINFO [0m:      	                   (2, 0.472),
+[92mINFO [0m:      	                   (3, 0.5146),
+[92mINFO [0m:      	                   (4, 0.4827),
+[92mINFO [0m:      	                   (5, 0.5644),
+[92mINFO [0m:      	                   (6, 0.6626),
+[92mINFO [0m:      	                   (7, 0.5509),
+[92mINFO [0m:      	                   (8, 0.637),
+[92mINFO [0m:      	                   (9, 0.6312),
+[92mINFO [0m:      	                   (10, 0.6242),
+[92mINFO [0m:      	                   (11, 0.7009),
+[92mINFO [0m:      	                   (12, 0.6903),
+[92mINFO [0m:      	                   (13, 0.7601),
+[92mINFO [0m:      	                   (14, 0.727),
+[92mINFO [0m:      	                   (15, 0.8162),
+[92mINFO [0m:      	                   (16, 0.7716),
+[92mINFO [0m:      	                   (17, 0.7985),
+[92mINFO [0m:      	                   (18, 0.8682),
+[92mINFO [0m:      	                   (19, 0.8276),
+[92mINFO [0m:      	                   (20, 0.7784),
+[92mINFO [0m:      	                   (21, 0.7186),
+[92mINFO [0m:      	                   (22, 0.7133),
+[92mINFO [0m:      	                   (23, 0.8145),
+[92mINFO [0m:      	                   (24, 0.8615),
+[92mINFO [0m:      	                   (25, 0.8104),
+[92mINFO [0m:      	                   (26, 0.8107),
+[92mINFO [0m:      	                   (27, 0.8776),
+[92mINFO [0m:      	                   (28, 0.8556),
+[92mINFO [0m:      	                   (29, 0.8794),
+[92mINFO [0m:      	                   (30, 0.8457)]}
+[92mINFO [0m:      
+🏃 View run fedprox_alpha0.05_mu1.0_seed0 at: http://mlflow:5000/#/experiments/1/runs/a659ab245a0644608c0f622bc7872f3d
+🧪 View experiment at: http://mlflow:5000/#/experiments/1
+--- fedprox_alpha0.05_mu1.0_seed0 termine en 431s
+>>> mu=1.0      accuracy finale = 0.8538
+
+>>> mu retenu pour la grille : 0.01
+
+
+=== local_alpha0.05_seed0 ===
+[local] round   1/30  accuracy=0.2824 (+/-0.0968)
+[local] round   2/30  accuracy=0.3191 (+/-0.1146)
+[local] round   3/30  accuracy=0.3403 (+/-0.1125)
+[local] round   4/30  accuracy=0.3519 (+/-0.1045)
+[local] round   5/30  accuracy=0.3522 (+/-0.1092)
+[local] round   6/30  accuracy=0.3608 (+/-0.0975)
+[local] round   7/30  accuracy=0.3632 (+/-0.1045)
+[local] round   8/30  accuracy=0.3728 (+/-0.0848)
+[local] round   9/30  accuracy=0.3781 (+/-0.0842)
+[local] round  10/30  accuracy=0.3752 (+/-0.0866)
+[local] round  11/30  accuracy=0.3818 (+/-0.0822)
