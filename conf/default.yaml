@@ -1,0 +1,22 @@
+# Hyperparametres de reference — un seul endroit pour tout le projet.
+dataset: mnist
+racine_donnees: /data
+
+# Federation
+nb_clients: 10
+fraction_fit: 0.5      # 5 clients tires par round
+rounds: 50
+
+# Entrainement local
+epoques_locales: 2
+batch_size: 32
+lr: 0.01
+momentum: 0.9
+
+# Heterogeneite et FedProx
+alpha: 0.5
+mu: 0.0                # 0.0 => FedAvg exactement
+
+# Reproductibilite
+seed: 0
+methode: fedavg        # fedavg | fedprox | centralise | local
