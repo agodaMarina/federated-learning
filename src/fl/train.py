@@ -1,7 +1,7 @@
 """Entrainement local d'un client et evaluation sur le jeu de test global.
 
-Version FedAvg : la perte est la seule perte de classification. Le terme proximal
-de FedProx sera ajoute ici a la tache 10 — le diff tiendra en quelques lignes.
+Contient le terme proximal de FedProx : c'est la SEULE difference entre les deux
+algorithmes compares dans ce projet.
 """
 import random
 
@@ -26,20 +26,44 @@ def entrainer_localement(
     epoques: int,
     lr: float,
     momentum: float,
+    mu: float = 0.0,
 ) -> float:
-    """Entraine le modele sur les donnees locales. Retourne la perte moyenne."""
+    """Entraine le modele sur les donnees locales. Retourne la perte de classification.
+
+    * Terme proximal de FedProx : si mu > 0, on ajoute (mu/2)*||w - w_t||^2 a la perte,
+    ou w_t est le modele global recu au debut du round. Ce terme penalise la derive
+    du modele local par rapport au consensus global — c'est toute la difference entre
+    FedProx et FedAvg (Li et al., 2020). mu = 0 redonne FedAvg exactement.
+    """
     modele.train()
     optimiseur = torch.optim.SGD(modele.parameters(), lr=lr, momentum=momentum)
+
+    # w_t : copie figee du modele global, prise AVANT tout pas de gradient.
+    poids_globaux = None
+    if mu > 0.0:
+        poids_globaux = [p.detach().clone() for p in modele.parameters()]
 
     somme_pertes, nb_echantillons = 0.0, 0
     for _ in range(epoques):
         for images, cibles in chargeur_donnees:
             optimiseur.zero_grad()
-            perte = _CRITERE(modele(images), cibles)
-            perte.backward()
+
+            perte_classification = _CRITERE(modele(images), cibles)
+            perte_totale = perte_classification
+
+            if poids_globaux is not None:
+                ecart_au_global = sum(
+                    ((locale - globale) ** 2).sum()
+                    for locale, globale in zip(modele.parameters(), poids_globaux)
+                )
+                perte_totale = perte_classification + (mu / 2.0) * ecart_au_global
+
+            perte_totale.backward()
             optimiseur.step()
 
-            somme_pertes += perte.item() * len(cibles)
+            # On ne comptabilise que la perte de classification : elle reste
+            # comparable entre FedAvg et FedProx.
+            somme_pertes += perte_classification.item() * len(cibles)
             nb_echantillons += len(cibles)
 
     return somme_pertes / nb_echantillons if nb_echantillons else 0.0

@@ -7,9 +7,10 @@ services:
     environment:
       HOME: /tmp
     command: >
-      mlflow server --host 0.0.0.0 --port 5000
+      mlflow server --host 0.0.0.0 --port 5000 --workers 1
       --backend-store-uri sqlite:////mlruns/mlflow.db
       --default-artifact-root file:///mlruns/artifacts
+      --allowed-hosts mlflow:5000,mlflow,localhost,localhost:5000,127.0.0.1,127.0.0.1:5000
     ports:
       - "5000:5000"
     volumes:
@@ -26,6 +27,8 @@ services:
       MLFLOW_TRACKING_URI: http://mlflow:5000
       HOME: /tmp
       MPLCONFIGDIR: /tmp/matplotlib
+      GIT_PYTHON_REFRESH: quiet
+      USER: marina
     depends_on:
       - mlflow
     volumes:
@@ -41,6 +44,8 @@ services:
       MLFLOW_TRACKING_URI: http://mlflow:5000
       HOME: /tmp
       MPLCONFIGDIR: /tmp/matplotlib
+      GIT_PYTHON_REFRESH: quiet
+      USER: marina
     depends_on:
       - mlflow
     volumes:

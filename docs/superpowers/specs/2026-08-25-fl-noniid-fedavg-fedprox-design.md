@@ -234,3 +234,6 @@ dès le départ ; aucune refonte nécessaire.
 | 2026-08-25 | Conteneurs root → `mlruns/` non versionnable sans sudo | `user: "${HOST_UID:-0}:${HOST_GID:-0}"` via `.env` |
 | 2026-08-25 | flwr 1.34.0 : `flwr.client.ClientApp is flwr.clientapp.ClientApp` → True | l'API `server_fn`/`ServerAppComponents` du plan reste valide |
 | 2026-08-25 | `flwr.serverapp.strategy` fournit un `FedProx` natif | non utilisé : le terme proximal doit rester visible dans notre code |
+| 2026-08-25 | MLflow 3.15 rejette l'en-tête `Host: mlflow:5000` (anti-DNS-rebinding) | `--allowed-hosts mlflow:5000,mlflow,localhost,...` plutôt que `--disable-security-middleware` |
+| 2026-08-25 | Bruit MLflow : `getpwuid` (UID sans entrée passwd) et GitPython absent | `USER` et `GIT_PYTHON_REFRESH=quiet` dans l'environnement des conteneurs |
+| 2026-08-25 | Centralisé à 98.9 % dès 3 époques : MNIST est facile | cible de convergence ≈ 0.94 ; risque que l'écart FedProx−FedAvg soit dans le bruit — arbitrage à la tâche 9 sur la base de FedAvg à α=0.1 (leviers : E, α=0.05, CIFAR-10) |

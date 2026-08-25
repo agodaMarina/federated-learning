@@ -146,6 +146,7 @@ services:
       mlflow server --host 0.0.0.0 --port 5000
       --backend-store-uri sqlite:////mlruns/mlflow.db
       --default-artifact-root file:///mlruns/artifacts
+      --allowed-hosts mlflow:5000,mlflow,localhost,localhost:5000,127.0.0.1,127.0.0.1:5000
     ports:
       - "5000:5000"
     volumes:
@@ -163,6 +164,8 @@ services:
       MLFLOW_TRACKING_URI: http://mlflow:5000
       HOME: /tmp
       MPLCONFIGDIR: /tmp/matplotlib
+      GIT_PYTHON_REFRESH: quiet
+      USER: marina
     depends_on:
       - mlflow
     volumes:
@@ -178,6 +181,8 @@ services:
       MLFLOW_TRACKING_URI: http://mlflow:5000
       HOME: /tmp
       MPLCONFIGDIR: /tmp/matplotlib
+      GIT_PYTHON_REFRESH: quiet
+      USER: marina
     depends_on:
       - mlflow
     volumes:
@@ -1107,7 +1112,8 @@ git commit -m "Tâche 5 : petit CNN, entraînement local et évaluation"
 
 - [ ] **Step 1: Écrire le test**
 
-Le test n'a pas besoin du serveur : il pointe MLflow vers un dossier temporaire.
+Le test n'a pas besoin du serveur : il pointe MLflow vers une base SQLite temporaire.
+(MLflow 3.15 refuse le file store, y compris côté client — cf. §16 de la spec.)
 
 ```python
 # tests/test_tracking.py
@@ -1120,7 +1126,9 @@ from fl import tracking
 
 @pytest.fixture()
 def mlflow_local(tmp_path, monkeypatch):
-    monkeypatch.setenv("MLFLOW_TRACKING_URI", f"file://{tmp_path}")
+    # SQLite temporaire : MLflow 3.15 refuse le file store, et un test ne doit
+    # dependre d'aucun serveur.
+    monkeypatch.setenv("MLFLOW_TRACKING_URI", f"sqlite:///{tmp_path}/test.db")
     yield tmp_path
 
 
@@ -1997,7 +2005,7 @@ from fl.config import charger_config
 
 
 def test_local_seul_retourne_une_accuracy_par_round(monkeypatch, tmp_path):
-    monkeypatch.setenv("MLFLOW_TRACKING_URI", f"file://{tmp_path}")
+    monkeypatch.setenv("MLFLOW_TRACKING_URI", f"sqlite:///{tmp_path}/test.db")
     from fl.tracking import run_mlflow
 
     cfg = charger_config(methode="local", alpha=0.5, rounds=2, nb_clients=3, seed=0)

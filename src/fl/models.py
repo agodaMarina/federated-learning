@@ -30,8 +30,17 @@ class PetitCNN(nn.Module):
 
 
 def obtenir_poids(modele: nn.Module) -> list[np.ndarray]:
-    """Poids du modele sous la forme attendue par Flower."""
-    return [tenseur.detach().cpu().numpy() for tenseur in modele.state_dict().values()]
+    """Poids du modele sous la forme attendue par Flower.
+
+    Le .copy() est indispensable : .numpy() renvoie une VUE partageant la memoire
+    du tenseur. Sans copie, les tableaux retournes continueraient de changer a
+    chaque pas de gradient — on ne photographierait pas les poids, on pointerait
+    dessus. C'est ce qui rendait la distance au modele global systematiquement nulle.
+    """
+    return [
+        tenseur.detach().cpu().numpy().copy()
+        for tenseur in modele.state_dict().values()
+    ]
 
 
 def fixer_poids(modele: nn.Module, poids: list[np.ndarray]) -> None:
