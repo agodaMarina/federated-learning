@@ -1,0 +1,53 @@
+ Container new-fl-noniid-mlflow-1  Running
+4 run(s) deja termine(s) dans MLflow.
+
+--- centralise_seed0 : deja termine, ignore
+
+=== centralise_seed1 ===
+[centralise] epoque   1/30  accuracy=0.9859
+[centralise] epoque   2/30  accuracy=0.9848
+[centralise] epoque   3/30  accuracy=0.9881
+[centralise] epoque   4/30  accuracy=0.9861
+[centralise] epoque   5/30  accuracy=0.9879
+[centralise] epoque   6/30  accuracy=0.9866
+[centralise] epoque   7/30  accuracy=0.9898
+[centralise] epoque   8/30  accuracy=0.9892
+[centralise] epoque   9/30  accuracy=0.9895
+[centralise] epoque  10/30  accuracy=0.9881
+[centralise] epoque  11/30  accuracy=0.9887
+[centralise] epoque  12/30  accuracy=0.9888
+[centralise] epoque  13/30  accuracy=0.9881
+[centralise] epoque  14/30  accuracy=0.9873
+[centralise] epoque  15/30  accuracy=0.9880
+[centralise] epoque  16/30  accuracy=0.9895
+[centralise] epoque  17/30  accuracy=0.9901
+[centralise] epoque  18/30  accuracy=0.9904
+[centralise] epoque  19/30  accuracy=0.9901
+[centralise] epoque  20/30  accuracy=0.9900
+[centralise] epoque  21/30  accuracy=0.9902
+[centralise] epoque  22/30  accuracy=0.9905
+[centralise] epoque  23/30  accuracy=0.9905
+[centralise] epoque  24/30  accuracy=0.9905
+[centralise] epoque  25/30  accuracy=0.9905
+[centralise] epoque  26/30  accuracy=0.9906
+[centralise] epoque  27/30  accuracy=0.9906
+[centralise] epoque  28/30  accuracy=0.9906
+[centralise] epoque  29/30  accuracy=0.9907
+[centralise] epoque  30/30  accuracy=0.9906
+🏃 View run centralise_seed1 at: http://mlflow:5000/#/experiments/1/runs/67b355dfce184353a42b7d824d4b34eb
+🧪 View experiment at: http://mlflow:5000/#/experiments/1
+--- centralise_seed1 termine en 651s
+
+=== centralise_seed2 ===
+[centralise] epoque   1/30  accuracy=0.9805
+[centralise] epoque   2/30  accuracy=0.9862
+[centralise] epoque   3/30  accuracy=0.9856
+[centralise] epoque   4/30  accuracy=0.9857
+[centralise] epoque   5/30  accuracy=0.9895
+[centralise] epoque   6/30  accuracy=0.9885
+[centralise] epoque   7/30  accuracy=0.9854
+[centralise] epoque   8/30  accuracy=0.9890
+[centralise] epoque   9/30  accuracy=0.9896
+[centralise] epoque  10/30  accuracy=0.9899
+[centralise] epoque  11/30  accuracy=0.9914
+[centralise] epoque  12/30  accuracy=0.9883

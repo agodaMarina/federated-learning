@@ -2,14 +2,13 @@
 
 Exemples :
     python scripts/run_single.py --methode centralise --seed 0
-    python scripts/run_single.py --methode fedavg --alpha 0.1 --seed 0
+    python scripts/run_single.py --methode local --alpha 0.05 --seed 0
+    python scripts/run_single.py --methode fedprox --alpha 0.1 --mu 0.01 --seed 0
 """
 import argparse
 
-from fl.baselines import entrainer_centralise
 from fl.config import charger_config
-from fl.server_app import lancer_federe
-from fl.tracking import logger_final, run_mlflow
+from fl.runner import executer
 
 
 def analyser_arguments() -> argparse.Namespace:
@@ -22,6 +21,8 @@ def analyser_arguments() -> argparse.Namespace:
     p.add_argument("--rounds", type=int, default=None)
     p.add_argument("--phase", default="baseline",
                    help="tag MLflow : baseline | grid | mu_sweep")
+    p.add_argument("--cible", type=float, default=None,
+                   help="seuil d'accuracy pour rounds_to_target")
     return p.parse_args()
 
 
@@ -30,20 +31,9 @@ def main() -> None:
     surcharges = {
         cle: valeur
         for cle, valeur in vars(args).items()
-        if valeur is not None and cle != "phase"
+        if valeur is not None and cle not in ("phase", "cible")
     }
-    cfg = charger_config(**surcharges)
-
-    with run_mlflow(cfg, phase=args.phase):
-        if cfg.methode == "centralise":
-            entrainer_centralise(cfg)
-        elif cfg.methode in ("fedavg", "fedprox"):
-            accuracies = lancer_federe(cfg)
-            logger_final(final_accuracy=accuracies[-1])
-        else:
-            raise NotImplementedError(
-                f"La methode {cfg.methode!r} arrive a une tache ulterieure du plan."
-            )
+    executer(charger_config(**surcharges), phase=args.phase, cible=args.cible)
 
 
 if __name__ == "__main__":

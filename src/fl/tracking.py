@@ -36,11 +36,14 @@ def logger_round(numero: int, **metriques: float) -> None:
 
 def logger_final(**metriques) -> None:
     """Metriques de fin de run. `rounds_to_target=None` signifie "jamais atteint"."""
-    if "rounds_to_target" in metriques and metriques["rounds_to_target"] is None:
-        metriques.pop("rounds_to_target")
-        mlflow.set_tag("cible_atteinte", "non")
-    else:
-        mlflow.set_tag("cible_atteinte", "oui")
+    # Le tag n'est pose QUE si la cible a ete evaluee : sans cible demandee,
+    # ecrire "oui" serait mentir.
+    if "rounds_to_target" in metriques:
+        if metriques["rounds_to_target"] is None:
+            metriques.pop("rounds_to_target")
+            mlflow.set_tag("cible_atteinte", "non")
+        else:
+            mlflow.set_tag("cible_atteinte", "oui")
     mlflow.log_metrics({cle: float(valeur) for cle, valeur in metriques.items()})
 
 
